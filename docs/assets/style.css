@@ -194,6 +194,11 @@ h3 { font-size: clamp(19px, 1.45vw, 27px); line-height: 1.15; letter-spacing: -.
 .case-head dl > div, .contact dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 2px 20px; padding: 14px 0; border-top: 1px solid var(--line); }
 .case-head dl > div:last-child, .contact dl > div:last-child { border-bottom: 1px solid var(--line); }
 .case-head dd, .contact dd { color: var(--white); }
+.brief { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.brief > div { padding-top: 18px; border-top: 1px solid var(--line); }
+.brief dt { margin-bottom: 14px; color: var(--accent); }
+.brief dd { max-width: 46ch; }
+.brief b { white-space: nowrap; }
 .shot { padding: 0 var(--pad); }
 .shot img { width: 100%; }
 .points { display: grid; gap: 48px; }
@@ -233,7 +238,7 @@ h3 { font-size: clamp(19px, 1.45vw, 27px); line-height: 1.15; letter-spacing: -.
   .set[aria-hidden] { display: none; }
 }
 @media (max-width: 900px) {
-  .split, .section-head, .case-head, .contact { grid-template-columns: minmax(0, 1fr); }
+  .split, .section-head, .case-head, .contact, .brief { grid-template-columns: minmax(0, 1fr); }
   .sticky { position: static; }
   .caps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .contact > .cut { order: -1; aspect-ratio: 16 / 10; }
