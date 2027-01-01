@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Kateryna Yushchenko",
+    "role": "Head of Product & Dev",
+    "company": "Enestech",
+    "logo": "senet",
+    "row": 1,
+    "text": [
+      "Oleksandr is a talented, ambitious and result-oriented designer. He is always looking for new solutions and fresh ideas that help team under his leadership to achieve product goals. Oleksandr proved himself as a constructive leader and was able to set up processes inside design team. He gets work done with an outstanding speed without compromising with quality."
+    ]
+  },
+  {
+    "name": "Daniel Podorojniy",
+    "role": "Product Designer",
+    "company": "Enestech",
+    "logo": "senet",
+    "row": 1,
+    "text": [
+      "I was really blessed working with Oleksandr. He made a huge increase in the productivity and motivation level all across the product design & development process, which helped me personally to become more productive.",
+      "Oleksandr is one of the most dedicated professionals I've worked with and he always kept our morale up and always cared about the team members. I've learned so much working under his leadership and as a skilled mentor he showed me what a real leadership look like and what an excellent product design process should be.",
+      "Oleksandr earns my highest recommendation not just as a great leader but as a great human being. Hope to work with him again."
+    ]
+  },
+  {
+    "name": "Patrick Lerner",
+    "role": "Dev Lead",
+    "company": "Instaffo",
+    "logo": "instaffo",
+    "row": 1,
+    "text": [
+      "Working with Oleks on our core product was a great experience overall. He came in and put structure and order to some chaotic decisions made before his time, and then helped us instrumentally to apply a new design language to our product, which has proven to be an important and positive investment over time.",
+      "You can tell a lot that he really cares to deliver a good result in the end and does all possible to work together with developers and stakeholders to reach it."
+    ]
+  },
+  {
+    "name": "Nataliia Butko",
+    "role": "Product Designer",
+    "company": "Enabl3",
+    "logo": "enabl3",
+    "row": 1,
+    "text": [
+      "Working with Oleksandr was an incredible experience. He led our design team with a clear vision and a strong focus on user-centered design. Oleksandr has a talent for fostering a collaborative environment where every team member feels valued and motivated. He is an exceptional mentor who helped me grow as a designer, always providing constructive feedback and support.",
+      "I highly recommend Oleksandr as a design leader who can inspire and elevate any team."
+    ]
+  },
+  {
+    "name": "Nikita Mykhailov",
+    "role": "Engineering Manager",
+    "company": "eBay Kleinanzeigen",
+    "logo": "ebay",
+    "row": 2,
+    "text": [
+      "I worked along side Oleksandr some time and he never failed to impress me.",
+      "He is the type of employee who seems to have a never ending amount of tricks up their sleeve. Right when you think you've seen the best of his abilities he quickly shows you that he's so much more. First off, Oleksandr has a natural gift for design, user experience and client workflows. He is also an excellent team player, an awesome person to work with, he's fun, hard working and extremely talented.",
+      "I couldn't recommend him any more highly for any position in UX/UI design."
+    ]
+  },
+  {
+    "name": "Alexander Backer",
+    "role": "Frontend Engineer",
+    "company": "Instaffo",
+    "logo": "instaffo",
+    "row": 2,
+    "text": [
+      "Working with Oleksandr is an absolute pleasure. He designed and wire framed almost our entire company's wep-app UI and UX nearly by himself. He's a talented designer with many diverse skills, not just design. As a developer I always appreciated his openness and creativity to help me find solutions that were technically possible, yet aesthetically pleasing. One of the things I most appreciate is his speed in delivering new designs and his fast response rate. He pays a lot of attention to detail and works hard to improve our product.",
+      "I regard Oleksandr as a talented UI/UX designer and am grateful to have worked alongside him."
+    ]
+  },
+  {
+    "name": "Pascal Dietrich",
+    "role": "Marketing Manager",
+    "company": "Instaffo",
+    "logo": "instaffo",
+    "row": 2,
+    "text": [
+      "Oleks did great and creative work and pushed new projects forward. Working with him has always been productive."
+    ]
+  }
+]
