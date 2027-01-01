@@ -167,7 +167,7 @@ page({
 ${logos(ctx)}
 <section class="wrap"><div class="section-head reveal"><h2>My services</h2><div><p>Providing services in digital product design, design management, strategic consulting, and mentorship to help teams and businesses reach their full potential.</p>${btn(ctx.r + 'about/#capabilities', 'Explore more')}</div></div>
 <ol class="services">${each(services, ([i, t, d], n) => `<li class="reveal"><span class="accent">//${n + 1}</span><div><h3>${esc(t)}</h3><p>${d}</p></div><div class="cut">${img(ctx, i, { sizes: '(max-width: 760px) 92vw, 30vw' })}</div></li>`)}</ol></section>
-<section class="wrap"><div class="section-head reveal"><h2>Featured cases</h2><div><p>My creative spirit comes alive in the digital realm. With nimble fingers flying across the keyboard, I craft clear experiences out of nothing but ones and zeroes.</p>${btn(ctx.r + 'cases/', 'View all')}</div></div>
+<section class="wrap"><div class="section-head reveal"><h2>Featured cases</h2><div><p>Four product companies where I led design.</p>${btn(ctx.r + 'cases/', 'View all')}</div></div>
 <div class="cases">${each(cases, (c) => caseCard(ctx, c))}</div></section>
 ${statement('Transforming vision into digital', '.reality', 'Combining strategic insight and design mastery to drive business impact across digital experiences.', 'right')}
 ${bleed(ctx, 'vision')}
@@ -188,12 +188,12 @@ page({
   file: 'about/index.html',
   title: 'About — Oleksandr Yatsenko',
   description: 'Crafting impactful design journeys: career, experience, stack and services of Oleksandr Yatsenko, design leader, mentor and consultant.',
-  body: (ctx) => `<section class="wrap page-head center"><h1>About me</h1><p>Crafting impactful design journeys</p>${btn('#career', 'Learn detailed')}</section>
+  body: (ctx) => `<section class="wrap page-head center"><h1>About me</h1><p>Crafting impactful design journeys</p>${btn('#experience', 'See my experience')}</section>
 <div class="wrap tight"><div class="cut wide">${img(ctx, 'together', { eager: true })}</div>
 <dl class="stats">${each([['10+', 'Years of experience'], ['100+', 'Completed projects'], ['50M+', 'Users impacted'], ['95%', 'Client satisfaction rate']], ([v, l]) => `<div class="reveal"><dt>${l}</dt><dd>${v}</dd></div>`)}</dl></div>
 <section class="wrap intro" id="career">${each(about.intro, (x) => `<div class="split reveal"><h2>${esc(x.title)}</h2><p>${esc(x.text)}</p></div>`)}</section>
 <div class="wrap tight triptych"><div class="cut">${img(ctx, 'circuits', { sizes: '33vw' })}</div><div class="cut">${img(ctx, 'hero', { alt: 'Stylised portrait of Oleksandr Yatsenko', sizes: '(max-width: 760px) 92vw, 33vw' })}</div><div class="cut">${img(ctx, 'circuits', { sizes: '33vw' })}</div></div>
-<section class="wrap split"><h2 class="sticky reveal">Experience</h2><ol class="rows">
+<section class="wrap split" id="experience"><h2 class="sticky reveal">Experience</h2><ol class="rows">
 ${each(about.experience, (x) => `<li class="reveal"><div class="row-head"><h3>${esc(x.company)}</h3><span>${esc(x.years)}</span></div><p class="accent">${esc(x.role)}</p><p>${esc(x.text)}</p></li>`)}</ol></section>
 <section class="wrap"><h2 class="reveal">All my stack</h2><ul class="stack">${each(stack, ([n, d, p, hot]) => `<li class="reveal${hot ? ' hot' : ''}"><strong>${p}%</strong><div><h3>${n}</h3><p>${d}</p></div><i${p === 100 ? ' class="full"' : ''} aria-hidden="true"></i></li>`)}</ul></section>
 ${statement('Agile design', '.management', 'Adapting quickly to market changes while maintaining high design standards and quality.', 'right')}
@@ -219,8 +219,8 @@ page({
 page({
   file: 'contact/index.html',
   title: 'Contact — Oleksandr Yatsenko',
-  description: "Reach out and let's create something amazing together.",
-  body: (ctx) => `<section class="wrap contact"><div><h1>Ring a bell!</h1><p>Reach out and let's create something amazing together. Let's achieve greatness.</p>
+  description: 'Hiring for a design role? Contact Oleksandr Yatsenko by email or on LinkedIn.',
+  body: (ctx) => `<section class="wrap contact"><div><h1>Ring a bell!</h1><p>Hiring for a design role? Email me or message me on LinkedIn.</p>
 <dl><div><dt>Email me</dt><dd><a href="mailto:${site.email}">${site.email}</a></dd></div><div><dt>Follow me</dt><dd>${social()}</dd></div><div><dt>Current location</dt><dd>Kyiv, Ukraine</dd></div></dl></div>
 <div class="cut">${img(ctx, 'svc3', { eager: true, sizes: '(max-width: 900px) 92vw, 46vw' })}</div></section>`,
 });
@@ -239,7 +239,8 @@ cases.forEach((c, n) => page({
     const shot = (i) => `<div class="shot reveal">${img(ctx, `${c.images}-${i}`, { alt: `${c.title} project visuals` })}</div>`;
     const part = (title, groups) => `<section class="wrap split"><h2 class="sticky reveal">${title}</h2><div class="points">${points(groups)}</div></section>`;
     return `<section class="wrap case-head"><div><h1>${esc(c.title)}</h1>${tags(c.tags)}<p>${rich(c.description)}</p></div>
-<dl><div><dt>Role</dt><dd>${esc(c.role)}</dd></div><div><dt>Year</dt><dd>${c.year}</dd></div><div><dt>Domain</dt><dd>${esc(c.domain)}</dd></div><div><dt>Web page</dt><dd>${ext(c.url, 'View now')}</dd></div></dl></section>
+<dl><div><dt>Role</dt><dd>${esc(c.role)}</dd></div><div><dt>${c.year.includes('–') ? 'Years' : 'Year'}</dt><dd>${c.year}</dd></div><div><dt>Domain</dt><dd>${esc(c.domain)}</dd></div><div><dt>Web page</dt><dd>${ext(c.url, 'View now')}</dd></div></dl></section>
+<section class="wrap tight"><h2 class="sr">In short</h2><dl class="brief">${each([['Problem', [c.brief.problem]], ['What I did', [c.brief.did]], ['Results', c.brief.result]], ([t, d]) => `<div><dt>${t}</dt>${d.map((x) => `<dd>${rich(x)}</dd>`).join('')}</div>`)}</dl></section>
 ${shot(1)}
 ${part('Challenges', c.challenges)}
 ${shot(c.images === 'tp' ? 2 : 3)}
